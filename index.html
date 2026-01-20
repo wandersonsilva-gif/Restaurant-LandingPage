@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Bella Tavola - Sabores Autênticos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <h2>Bella Tavola</h2>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Início</a></li>
+                <li><a href="#about" class="nav-link">Sobre</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">Galeria</a></li>
+                <li><a href="#testimonials" class="nav-link">Depoimentos</a></li>
+                <li><a href="#contact" class="nav-link">Contato</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <img src="https://mgx-backend-cdn.metadl.com/generate/images/921362/2026-01-20/687f21b1-fe38-4f6f-8af9-50613e2106b5.png" alt="Interior do Restaurante" class="hero-image">
+        <div class="hero-content">
+            <h1 class="hero-title fade-in">Bella Tavola</h1>
+            <p class="hero-subtitle fade-in-delay">Sabores Autênticos da Cozinha Mediterrânea</p>
+            <a href="#contact" class="btn btn-primary fade-in-delay-2">Faça sua Reserva</a>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sobre Nós</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://mgx-backend-cdn.metadl.com/generate/images/921362/2026-01-20/47d666dc-70b3-44f0-9872-8b952c381871.png" alt="Chef Cozinhando">
+                </div>
+                <div class="about-text">
+                    <h3>Uma Experiência Gastronômica Única</h3>
+                    <p>Há mais de 15 anos, o Bella Tavola tem sido sinônimo de excelência culinária e hospitalidade calorosa. Nossa paixão é criar experiências memoráveis através de pratos autênticos preparados com ingredientes frescos e selecionados.</p>
+                    <p>Nosso chef executivo, com formação internacional, combina técnicas tradicionais com toques contemporâneos, resultando em uma culinária que celebra os sabores genuínos da região mediterrânea.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-leaf"></i>
+                            <span>Ingredientes Frescos</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-award"></i>
+                            <span>Prêmios Internacionais</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-heart"></i>
+                            <span>Feito com Amor</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nosso Menu</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Descubra nossos pratos mais populares</p>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://mgx-backend-cdn.metadl.com/generate/images/921362/2026-01-20/a1f8f764-e99f-4165-9df9-6c3476724868.png" alt="Pasta Gourmet">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Tagliatelle al Tartufo</h3>
+                        <p>Massa fresca artesanal com molho de trufas negras, parmesão envelhecido e azeite extra virgem</p>
+                        <div class="menu-footer">
+                            <span class="price">R$ 89,00</span>
+                            <span class="badge">Especialidade</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://mgx-backend-cdn.metadl.com/generate/images/921362/2026-01-20/3a442bf5-7f1a-423f-88eb-214a31c3dba9.png" alt="Bife Grelhado">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Filetto di Manzo</h3>
+                        <p>Filé mignon grelhado ao ponto, acompanhado de legumes assados e molho de vinho tinto</p>
+                        <div class="menu-footer">
+                            <span class="price">R$ 125,00</span>
+                            <span class="badge">Chef's Choice</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-image">
+                        <img src="https://mgx-backend-cdn.metadl.com/generate/images/921362/2026-01-20/cabd292f-b506-41de-87cd-ae962db51ab4.png" alt="Sobremesa">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Tiramisù Classico</h3>
+                        <p>Sobremesa italiana tradicional com camadas de biscoito champagne, café expresso e mascarpone</p>
+                        <div class="menu-footer">
+                            <span class="price">R$ 32,00</span>
+                            <span class="badge">Popular</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-cta">
+                <a href="#contact" class="btn btn-secondary">Ver Menu Completo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Galeria</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Momentos especiais no Bella Tavola</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://mgx-backend-cdn.metadl.com/generate/images/921362/2026-01-20/687f21b1-fe38-4f6f-8af9-50613e2106b5.png" alt="Ambiente do Restaurante">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://mgx-backend-cdn.metadl.com/generate/images/921362/2026-01-20/09d34710-d41f-491f-b54f-349887b10a7c.png" alt="Taças de Vinho">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://mgx-backend-cdn.metadl.com/generate/images/921362/2026-01-20/a1f8f764-e99f-4165-9df9-6c3476724868.png" alt="Prato de Massa">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://mgx-backend-cdn.metadl.com/generate/images/921362/2026-01-20/3a442bf5-7f1a-423f-88eb-214a31c3dba9.png" alt="Bife">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://mgx-backend-cdn.metadl.com/generate/images/921362/2026-01-20/47d666dc-70b3-44f0-9872-8b952c381871.png" alt="Chef na Cozinha">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://mgx-backend-cdn.metadl.com/generate/images/921362/2026-01-20/cabd292f-b506-41de-87cd-ae962db51ab4.png" alt="Sobremesa">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">O Que Dizem Nossos Clientes</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Experiência incrível! A comida é excepcional e o atendimento é impecável. O Bella Tavola se tornou nosso restaurante favorito."</p>
+                    <div class="testimonial-author">
+                        <h4>Maria Silva</h4>
+                        <span>Cliente Regular</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"O melhor restaurante italiano da cidade! Os pratos são autênticos e preparados com muito cuidado. Recomendo muito!"</p>
+                    <div class="testimonial-author">
+                        <h4>João Santos</h4>
+                        <span>Crítico Gastronômico</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Ambiente acolhedor e romântico, perfeito para ocasiões especiais. A carta de vinhos é excelente e harmoniza perfeitamente com os pratos."</p>
+                    <div class="testimonial-author">
+                        <h4>Ana Costa</h4>
+                        <span>Sommelier</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Entre em Contato</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Faça sua reserva ou tire suas dúvidas</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Endereço</h4>
+                            <p>Rua das Flores, 123<br>Centro - São Paulo, SP<br>CEP: 01234-567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>(11) 3456-7890<br>(11) 98765-4321</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="e98a86879d889d86a98b8c8585889d889f8685889a99c78a8684c78b9b">[email&#160;protected]</a><br><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="95e7f0e6f0e7e3f4e6d5f7f0f9f9f4e1f4e3faf9f4e6e5bbf6faf8bbf7e7">[email&#160;protected]</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horário de Funcionamento</h4>
+                            <p>Segunda a Sexta: 12h - 15h, 19h - 23h<br>Sábado e Domingo: 12h - 23h</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Seu Nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Seu Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Seu Telefone" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="time" id="time" name="time" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="number" id="guests" name="guests" placeholder="Número de Pessoas" min="1" required>
+                        </div>
+                        <div class="form-group full-width">
+                            <textarea id="message" name="message" rows="4" placeholder="Mensagem (opcional)"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Reserva</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bella Tavola</h3>
+                    <p>Sabores autênticos da cozinha mediterrânea, preparados com paixão e dedicação.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Horários</h4>
+                    <ul>
+                        <li>Segunda - Sexta</li>
+                        <li>12h - 15h, 19h - 23h</li>
+                        <li>Sábado - Domingo</li>
+                        <li>12h - 23h</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Receba nossas novidades e promoções</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Seu email" required>
+                        <button type="submit" class="btn btn-small">Inscrever</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Wanderson Silva. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script type="module" src="./script.js"></script>
+</body>
+
+</html>
